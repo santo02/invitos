@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Undangan.Api/Undangan.Api.csproj" />
+    <Project Path="src/Undangan.Application/Undangan.Application.csproj" />
+    <Project Path="src/Undangan.Domain/Undangan.Domain.csproj" />
+    <Project Path="src/Undangan.Infrastructure/Undangan.Infrastructure.csproj" />
+  </Folder>
+</Solution>

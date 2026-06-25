@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&family=Pinyon+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3525cd;
+  --color-primary-dark: #2a1da6;
+  --color-primary-light: #e8e6fd;
+  --color-secondary: #855300;
+  --color-secondary-container: #fea619;
+  --color-accent: #6366f1;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ba1a1a;
+  --color-info: #3b82f6;
+
+  --color-surface: #f9f9ff;
+  --color-surface-container: #e6eeff;
+  --color-surface-hover: #eff3ff;
+  --color-border: #c7c4d8;
+  --color-text: #121c2a;
+  --color-text-secondary: #464555;
+  --color-text-muted: #777587;
+
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-logo: 'Pinyon Script', cursive;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.material-symbols-outlined {
+  font-size: 20px;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+/* Scrollbar */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }

@@ -1,0 +1,6 @@
+@Undangan.Api_HostAddress = http://localhost:5216
+
+GET {{Undangan.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
